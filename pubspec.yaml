@@ -1,0 +1,24 @@
+name: analisador_texto
+description: Aplicativo Analisador de Texto - Unidade 2 (MVVM + sqflite + validações)
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2
+  hive: ^2.2.3         # Core do Hive
+  hive_flutter: ^1.1.0 # Extensão para Flutter (Web/Mobile)
+  crypto: ^3.0.3
+  mask_text_input_formatter: ^2.9.0
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
